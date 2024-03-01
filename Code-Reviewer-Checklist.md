@@ -1,9 +1,9 @@
 This is a guide to help you through code reviews and how to comment on them.
 
 When you approve a PR, you’re offering your personal guarantee that:
-1. The PR does what it’s supposed to (prerequisite: you know what it’s supposed to do!)
-1. You understand how it does that (remember at some point in the future you may be asked to explain or maintain that code)
-1. You can’t think of any problems with the way it does that, or any better alternatives (some of those alternatives may have already been considered and dismissed by the author, and if so it's useful for them to include that in the PR description - e.g. see https://github.com/typicode/json-server/pull/1174 where the author explicitly spells out some of the things they _didn’t_ implement)
+1. The PR does what it’s supposed to _(prerequisite: you know what it’s supposed to do!)_
+1. You understand how it does that _(remember at some point in the future you may be asked to explain or maintain that code)_
+1. You can’t think of any problems with the way it does that, or any better alternatives _(some of those alternatives may have already been considered and dismissed by the author, and if so it's useful for them to include that in the PR description - e.g. see https://github.com/typicode/json-server/pull/1174 where the author explicitly spells out some of the things they _didn’t_ implement)_
 
 ### Resources
 
