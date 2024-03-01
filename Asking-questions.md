@@ -4,6 +4,8 @@ Page to describe the format of asking questions
 ### Why asking questions well is important?
 - **Faster reply and resolution**: if the person trying to help you doesn't have to ask you many questions, you will get a faster reply and be able to overcome your blocker
 - **Helps structuring your thoughts**: instead of just asking something out of pure frustration of being blocked or without reflecting on it, you take 5-10 minutes to actually write down your thoughts and ideas
+- **Supports your peers' learning**: others might have the same question or be blocked in a similar thing, and having you lead on the solution helps everyone, not just yourself
+
 
 
 ### Structure to ask a good question (and state which changes you made)
