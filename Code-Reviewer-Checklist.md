@@ -59,4 +59,3 @@ When you approve a PR, you’re offering your personal guarantee that:
    * ❓ question, needs answer before approval
    * ❌ problem, needs fixing before approval
    * 💡 suggestion, you can choose whether or not to include it
-* If you are leaving the **first review** (we require two approvals), re-request review from the appropriate team ([Class Planner Reviewers](https://github.com/orgs/CodeYourFuture/teams/class-planner-reviewers) for promotion PRs, [Class Planner Devs](https://github.com/orgs/CodeYourFuture/teams/class-planner-devs) for feature PRs).
