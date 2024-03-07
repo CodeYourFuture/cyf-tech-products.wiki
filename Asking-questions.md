@@ -11,7 +11,7 @@ Page to describe the format of asking questions
 ### Structure to ask a good question (and state which changes you made)
 1) Explain the changes you made 
 2) Explain your understanding of the scenario/goal of this specific problem/question
-3) Show the outcome you are having (if it's code-related, don't screenshot it, but add it as a snippet)
+3) Show the outcome you are having (if it's code-related, don't screenshot it, but add it as a [proper code snippet](https://slack.com/intl/en-gb/help/articles/204145658-Create-or-paste-code-snippets-in-Slack))
 4) Why you think it is the expected outcome
 5) Ask for advice/confirmation
 
