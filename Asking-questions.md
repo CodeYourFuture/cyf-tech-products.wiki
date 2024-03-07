@@ -16,7 +16,7 @@ Page to describe the format of asking questions
 5) Ask for advice/confirmation
 
 ### Resources
-[Don't Ask to Ask](https://dontasktoask.com/)
-[No Hello](https://www.nohello.com/)
-[How to Ask - Stackoverflow](https://stackoverflow.com/help/how-to-ask)
-[Read the Error message](https://docs.codeyourfuture.io/trainees/guides/common-responses/read-the-error-message)
+- [Don't Ask to Ask](https://dontasktoask.com/)
+- [No Hello](https://www.nohello.com/)
+- [How to Ask - Stack Overflow](https://stackoverflow.com/help/how-to-ask)
+- [Read the Error message](https://docs.codeyourfuture.io/trainees/guides/common-responses/read-the-error-message)
