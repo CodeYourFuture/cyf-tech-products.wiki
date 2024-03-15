@@ -30,9 +30,11 @@ yarn add --dev vite vitest @vitejs/plugin-react-swc jsdom
     })
     ```
 
-- Move `index.html` out of `public/` to the root of the package (i.e. as a sibling of `package.json` and `src/` and add a new line `<script type="module" src="/src/main.jsx"></script>` in the body (just after `<div id="root"></div>`).
+- Move `index.html` out of `public/` to the root of the package (i.e. as a sibling of `package.json` and `src/`) and add a new line `<script type="module" src="/src/main.jsx"></script>` in the body (just after `<div id="root"></div>`).
 
-- Rename `src/index.js` to `src/main.jsx` (see [JSX](#jsx))
+- Delete `src/serviceWorker.js` and remove any reference to it in `src/index.js`
+
+- Rename `src/index.js` to `src/main.jsx` (note this extension is now required, see [JSX](#jsx))
 
 ### Scripts
 
@@ -122,6 +124,13 @@ yarn add --dev sass
 
 _// TODO_
 
+### Proxy
+
+Migrate from CRA's [proxy setup][cra proxy] (`src/setupProxy.js`/`proxy` in `package.json`) to Vite's [proxy setup][vite proxy].
+Uninstall `http-proxy-middleware` if present.
+
+_// FIXME more detail needed?_
+
 ### Miscellaneous
 
 - Remove `browserslist` from `package.json` (Vite manages its own supported browsers).
@@ -139,6 +148,8 @@ npm uninstall react-scripts
 yarn remove react-scripts
 ```
 
+Review the dependency list - if you have anything referring to `jest` (except `@testing-library/jest-dom`, which is still compatible) it will need to be removed and/or updated.
+
 ### References
 
 - [#33 Migrate client tooling to Vite/Vitest](https://github.com/CodeYourFuture/tech-products-demo/pull/33) in `CodeYourFuture/tech-products-demo`
@@ -148,6 +159,7 @@ yarn remove react-scripts
 \* _this is achieved by literal text replacement, as `process.env` doesn't exist in the browser - see e.g. https://stackoverflow.com/a/76440819/3001761 for details_
 
 [adr-0002]: https://github.com/CodeYourFuture/cyf-tech-products/blob/main/docs/decisions/0002-migrate-from-cra-to-vite.md
+[cra proxy]: https://create-react-app.dev/docs/proxying-api-requests-in-development/
 [create react app]: https://create-react-app.dev/
 [css pre-processors]: https://vitejs.dev/guide/features.html#css-pre-processors
 [esm]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
@@ -161,6 +173,7 @@ yarn remove react-scripts
 [vite cli]: https://vitejs.dev/guide/cli.html
 [vite env]: https://vitejs.dev/guide/env-and-mode.html
 [vite preview port]: https://vitejs.dev/config/preview-options.html#preview-port
+[vite proxy]: https://vitejs.dev/config/server-options.html#server-proxy
 [vite server port]: https://vitejs.dev/config/server-options.html#server-port
 [vite sourcemap]: https://vitejs.dev/config/build-options.html#build-sourcemap
 [vitest]: https://vitest.dev/
