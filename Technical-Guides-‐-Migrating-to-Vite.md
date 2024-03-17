@@ -1,5 +1,3 @@
-> :construction: **Work in progress** :construction:
-
 As explained in [ADR-0002], we are migrating our [Create React App] (CRA)-based client applications over to [Vite] (and [Vitest] to replace CRA-managed [Jest]).
 
 ### Dependencies
@@ -22,10 +20,10 @@ Review the dependency list - if you have anything referring to `jest` (except `@
 
 ```bash
 # npm
-npm install --save-dev vite vitest @vitejs/plugin-react-swc jsdom
+npm install --save-dev vite @vitejs/plugin-react-swc
 
 # yarn
-yarn add --dev vite vitest @vitejs/plugin-react-swc jsdom
+yarn add --dev vite @vitejs/plugin-react-swc
 ```
 
 Note that Vite goes in `devDependencies`, unlike `react-scripts` which encouraged putting everything in `dependencies`. Take this opportunity to review what's in each dependency group, and move (i.e. `npm uninstall` then re-`npm install`) anything that's in the wrong place (e.g. linting- or testing-related dependencies should be `--save-dev`'d).
@@ -52,7 +50,7 @@ Note that Vite goes in `devDependencies`, unlike `react-scripts` which encourage
 
 - Delete `src/serviceWorker.js` and remove any reference to it in `src/index.js`
 
-- Rename `src/index.js` to `src/main.jsx` (note this extension is now required, see [JSX](#jsx))
+- Rename `src/index.js` to `src/main.jsx` (note this file extension is now required, see [JSX](#jsx))
 
 ### Scripts
 
@@ -109,7 +107,17 @@ Different configuration for different environments can be handled with `.env.[mo
 ### Tests
 
 Vitest is _API compatible_ with Jest, which means it's largely a drop-in replacement.
-And add the following section to the `vite.config.js` configuration file:
+Install the following test-specific dependencies:
+
+```bash
+# npm
+npm install --save-dev vitest jsdom
+
+# yarn
+yarn add --dev vitest jsdom
+```
+
+Add the following section to the `vite.config.js` configuration file:
 
 ```javascript
   test: {
@@ -138,21 +146,104 @@ yarn remove node-sass
 yarn add --dev sass
 ```
 
-### ESLint
+### Linting
 
-_// TODO_
+CRA bundled an ESLint configuration, which was likely in use.
+You may also have had other configs or plugins installed, and/or rules enabled - make note of these.
+ESLint configuration will definitely be in the `eslintConfig` field in `package.json`, but you may also have `.eslintrc` files.
+
+Instead of the CRA config we can use the configuration provided by the [Vite React template] by removing `eslintConfig` from `package.json` and creating a `.eslintrc.cjs` in the root of the package containing:
+
+```javascript
+module.exports = {
+  root: true,
+  env: { browser: true, es2020: true },
+  extends: [
+    'eslint:recommended',
+    'plugin:react/recommended',
+    'plugin:react/jsx-runtime',
+    'plugin:react-hooks/recommended',
+  ],
+  ignorePatterns: ['build', '.eslintrc.cjs'],
+  parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
+  settings: { react: { version: '18.2' } },
+  plugins: ['react-refresh'],
+  rules: {
+    'react-refresh/only-export-components': [
+      'warn',
+      { allowConstantExport: true },
+    ],
+  },
+}
+```
+
+This requires the following dependencies:
+
+```bash
+# npm
+npm install --save-dev eslint@8 eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-react-refresh
+
+# yarn
+yarn add --dev eslint@^8.57.0 eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-react-refresh
+```
+
+Update your linting script in `package.json` to explicitly include both `.js` and `.jsx` files, for example:
+
+```diff
+-     "lint": "eslint src",
++     "lint": "eslint --ext js,jsx src",
+```
+To restore the best of what CRA included, you can then also add:
+
+```bash
+# npm
+npm install --save-dev eslint-plugin-import eslint-plugin-jsx-a11y
+
+# yarn
+yarn add --dev eslint-plugin-import eslint-plugin-jsx-a11y
+```
+
+and add the following presets and rules:
+
+```diff
+    extends: [
+      'eslint:recommended',
+      'plugin:react/recommended',
+      'plugin:react/jsx-runtime',
+      'plugin:react-hooks/recommended',
++     'plugin:jsx-a11y/recommended',
+    ],
+```
+```diff
+    rules: {
++     'import/first': 'error',
++     'import/no-amd': 'error',
++     'import/no-anonymous-default-export': 'warn',
++     'import/no-webpack-loader-syntax': 'error',
+      'react-refresh/only-export-components': [
+        'warn',
+        { allowConstantExport: true },
+      ],
+    },
+```
 
 ### Proxy
 
 Migrate from CRA's [proxy setup][cra proxy] (`src/setupProxy.js`/`proxy` in `package.json`) to Vite's [proxy setup][vite proxy].
-Uninstall `http-proxy-middleware` if present.
+Uninstall `http-proxy-middleware` if present:
 
-_// FIXME more detail needed?_
+```bash
+# npm
+npm uninstall http-proxy-middleware
+
+# yarn
+yarn remove http-proxy-middleware
+```
 
 ### Miscellaneous
 
 - Remove `browserslist` from `package.json` (Vite manages its own supported browsers).
-- Update any documentation referring to CRA or Jest
+- Update any documentation (README, wiki, etc.) referring to CRA or Jest
 
 ### References
 
@@ -166,6 +257,7 @@ _// FIXME more detail needed?_
 [cra proxy]: https://create-react-app.dev/docs/proxying-api-requests-in-development/
 [create react app]: https://create-react-app.dev/
 [css pre-processors]: https://vitejs.dev/guide/features.html#css-pre-processors
+[eslint ext]: https://eslint.org/docs/latest/use/command-line-interface#--ext
 [esm]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
 [jest]: https://jestjs.io/
 [jest object]: https://jestjs.io/docs/jest-object
@@ -178,6 +270,7 @@ _// FIXME more detail needed?_
 [vite env]: https://vitejs.dev/guide/env-and-mode.html
 [vite preview port]: https://vitejs.dev/config/preview-options.html#preview-port
 [vite proxy]: https://vitejs.dev/config/server-options.html#server-proxy
+[vite react template]: https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react
 [vite server port]: https://vitejs.dev/config/server-options.html#server-port
 [vite sourcemap]: https://vitejs.dev/config/build-options.html#build-sourcemap
 [vitest]: https://vitest.dev/
