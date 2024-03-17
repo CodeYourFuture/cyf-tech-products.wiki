@@ -2,7 +2,23 @@
 
 As explained in [ADR-0002], we are migrating our [Create React App] (CRA)-based client applications over to [Vite] (and [Vitest] to replace CRA-managed [Jest]).
 
-### Installation
+### Dependencies
+
+#### Uninstallation
+
+Remove the old tooling with:
+ 
+```bash
+# npm
+npm uninstall react-scripts
+
+# yarn
+yarn remove react-scripts
+```
+
+Review the dependency list - if you have anything referring to `jest` (except `@testing-library/jest-dom`, which is still compatible) it will need to be removed and/or updated.
+
+#### Installation
 
 ```bash
 # npm
@@ -11,6 +27,8 @@ npm install --save-dev vite vitest @vitejs/plugin-react-swc jsdom
 # yarn
 yarn add --dev vite vitest @vitejs/plugin-react-swc jsdom
 ```
+
+Note that Vite goes in `devDependencies`, unlike `react-scripts` which encouraged putting everything in `dependencies`. Take this opportunity to review what's in each dependency group, and move (i.e. `npm uninstall` then re-`npm install`) anything that's in the wrong place (e.g. linting- or testing-related dependencies should be `--save-dev`'d).
 
 ### Basic configuration
 
@@ -91,16 +109,16 @@ Different configuration for different environments can be handled with `.env.[mo
 ### Tests
 
 Vitest is _API compatible_ with Jest, which means it's largely a drop-in replacement.
-Remove `jest` from `package.json`, if present, and add the following to the `vite.config.js` configuration file:
+And add the following section to the `vite.config.js` configuration file:
 
 ```javascript
-	test: {
-		environment: "jsdom",
-		globals: true,
-		setupFiles: [
-			"./src/setupTests.js",
-		],
-	},
+  test: {
+    environment: "jsdom",
+    globals: true,
+    setupFiles: [
+      "./src/setupTests.js",
+    ],
+  },
 ```
 
 Most of the globals (e.g. `describe`, `expect`, `it`) have the same names, but any references to properties of the [Jest object](https://jestjs.io/docs/jest-object), e.g. `jest.fn()`, need to be replaced with the equivalent from [the `vi` helper][vi helper], e.g. `vi.fn()`.
@@ -135,20 +153,6 @@ _// FIXME more detail needed?_
 
 - Remove `browserslist` from `package.json` (Vite manages its own supported browsers).
 - Update any documentation referring to CRA or Jest
-
-### Remove CRA and Jest
-
-Finally, remove the old tooling with:
- 
-```bash
-# npm
-npm uninstall react-scripts
-
-# yarn
-yarn remove react-scripts
-```
-
-Review the dependency list - if you have anything referring to `jest` (except `@testing-library/jest-dom`, which is still compatible) it will need to be removed and/or updated.
 
 ### References
 
