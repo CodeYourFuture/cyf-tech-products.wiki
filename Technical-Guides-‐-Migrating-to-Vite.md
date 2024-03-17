@@ -187,7 +187,7 @@ npm install --save-dev eslint@8 eslint-plugin-react eslint-plugin-react-hooks es
 yarn add --dev eslint@^8.57.0 eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-react-refresh
 ```
 
-Update your linting script in `package.json` to explicitly include both `.js` and `.jsx` files, for example:
+Update your linting script in `package.json` to explicitly [include][eslint ext] both `.js` and `.jsx` files, for example:
 
 ```diff
 -     "lint": "eslint src",
@@ -227,6 +227,29 @@ and add the following presets and rules:
     },
 ```
 
+CYF also has [its own ESLint configuration][cyf eslint] you could adopt at this point, by installing:
+
+```bash
+# npm
+npm install --save-dev @codeyourfuture/eslint-config-standard
+
+# yarn
+yarn add --dev @codeyourfuture/eslint-config-standard
+```
+
+and switching out the first preset:
+
+```diff
+    extends: [
+-     'eslint:recommended',
++     '@codeyourfuture/standard',
+      'plugin:react/recommended',
+      'plugin:react/jsx-runtime',
+      'plugin:react-hooks/recommended',
+      'plugin:jsx-a11y/recommended',
+    ],
+```
+
 ### Proxy
 
 Migrate from CRA's [proxy setup][cra proxy] (`src/setupProxy.js`/`proxy` in `package.json`) to Vite's [proxy setup][vite proxy].
@@ -257,6 +280,7 @@ yarn remove http-proxy-middleware
 [cra proxy]: https://create-react-app.dev/docs/proxying-api-requests-in-development/
 [create react app]: https://create-react-app.dev/
 [css pre-processors]: https://vitejs.dev/guide/features.html#css-pre-processors
+[cyf eslint]: https://www.npmjs.com/package/@codeyourfuture/eslint-config-standard
 [eslint ext]: https://eslint.org/docs/latest/use/command-line-interface#--ext
 [esm]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
 [jest]: https://jestjs.io/
