@@ -146,6 +146,8 @@ yarn remove node-sass
 yarn add --dev sass
 ```
 
+No further configuration is needed, Vite picks this up automatically if you import any relevant style files (as CRA did).
+
 ### Linting
 
 CRA bundled an ESLint configuration, which was likely in use.
