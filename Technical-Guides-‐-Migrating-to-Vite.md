@@ -150,7 +150,7 @@ No further configuration is needed, Vite picks this up automatically if you impo
 
 ### Linting
 
-CRA bundled an ESLint configuration, which was likely in use.
+CRA bundled [an ESLint configuration][cra eslint], which was likely in use.
 You may also have had other configs or plugins installed, and/or rules enabled - make note of these.
 ESLint configuration will definitely be in the `eslintConfig` field in `package.json`, but you may also have `.eslintrc` files.
 
@@ -280,6 +280,7 @@ yarn remove http-proxy-middleware
 \* _this is achieved by literal text replacement, as `process.env` doesn't exist in the browser - see e.g. https://stackoverflow.com/a/76440819/3001761 for details_
 
 [adr-0002]: https://github.com/CodeYourFuture/cyf-tech-products/blob/main/docs/decisions/0002-migrate-from-cra-to-vite.md
+[cra eslint]: https://github.com/facebook/create-react-app/tree/main/packages/eslint-config-react-app
 [cra proxy]: https://create-react-app.dev/docs/proxying-api-requests-in-development/
 [create react app]: https://create-react-app.dev/
 [css pre-processors]: https://vitejs.dev/guide/features.html#css-pre-processors
