@@ -1,5 +1,7 @@
 As explained in [ADR-0002], we are migrating our [Create React App] (CRA)-based client applications over to [Vite] (and [Vitest] to replace CRA-managed [Jest]).
 
+> ⚠️ If you have any problems migrating your app to Vite while following this guide, report them in [#cyf-tech-products](https://codeyourfuture.slack.com/archives/C04LXPM69B6).
+
 ### Dependencies
 
 #### Uninstallation
@@ -26,7 +28,7 @@ npm install --save-dev vite @vitejs/plugin-react-swc
 yarn add --dev vite @vitejs/plugin-react-swc
 ```
 
-Note that Vite goes in `devDependencies`, unlike `react-scripts` which encouraged putting everything in `dependencies`. Take this opportunity to review what's in each dependency group, and move (i.e. `npm uninstall` then re-`npm install`) anything that's in the wrong place (e.g. linting- or testing-related dependencies should be `--save-dev`'d).
+Note that Vite goes in `devDependencies`, unlike `react-scripts` which encouraged putting everything in `dependencies`. Take this opportunity to review what's in each dependency group, and move (i.e. `npm uninstall`/`yarn remove` then re-`npm install`/`yarn add`) anything that's in the wrong place (e.g. linting- or testing-related dependencies should be `--save-dev`'d).
 
 ### Basic configuration
 
