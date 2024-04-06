@@ -228,6 +228,8 @@ and add the following presets and rules:
     ],
 ```
 ```diff
+-   plugins: ['react-refresh'],
++   plugins: ['import', 'react-refresh'],
     rules: {
 +     'import/first': 'error',
 +     'import/no-amd': 'error',
