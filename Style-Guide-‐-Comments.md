@@ -51,7 +51,7 @@ gets rendered when you mouse-over a call to that function as:
 <details>
 <summary>Sometimes a file gets quite long and we want to split it into logical sections. To make this <em>useful</em>, use comments that enable <a href="https://code.visualstudio.com/docs/editor/codebasics#_folding">folding</a> in the editor.</summary>
 
-#### Don't
+**Don't**:
 
 ```javascript
 // steps
@@ -70,7 +70,7 @@ router.post('/feedback-point', createFeedbackPoint)
 router.put('/feedback-point', editFeedbackPoint)
 ```
 
-#### Do
+**Do:**
 
 ```javascript
 // #region steps
@@ -110,7 +110,7 @@ router.put('/feedback-point', editFeedbackPoint)
 
 For example, from the [MDN style guide](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide/Code_style_guide/JavaScript#comments), contrast the comments that restate _what_ vs. the comment that adds _why_:
 
-#### Don't
+**Don't**:
 
 ```javascript
 let total = 0;
@@ -122,7 +122,7 @@ for (let i = 0; i < 4; i++) {
 }
 ```
 
-#### Do
+**Do**:
 
 ```javascript
 let total = 0;
