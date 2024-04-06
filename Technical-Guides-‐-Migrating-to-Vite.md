@@ -140,7 +140,21 @@ Add the following section to the `vite.config.js` configuration file:
   },
 ```
 
+If the `src/setupTests.js` file is in use, add that too:
+
+```diff
+    test: {
+      environment: "jsdom",
+      globals: true,
++     setupFiles: [
++       "./src/setupTests.js",
++     ],
+    },
+```
+
 Most of the globals (e.g. `describe`, `expect`, `it`) have the same names, but any references to properties of the [Jest object](https://jestjs.io/docs/jest-object), e.g. `jest.fn()`, need to be replaced with the equivalent from [the `vi` helper][vi helper], e.g. `vi.fn()`.
+
+Any [additional configuration][cra jest] under the `"jest"` property in `package.json` will also have to be reviewed and possibly migrated.
 
 ### SASS
 
@@ -302,6 +316,7 @@ yarn remove http-proxy-middleware
 [adr-0001]: https://github.com/CodeYourFuture/cyf-tech-products/blob/main/docs/decisions/0001-supported-node-versions.md
 [adr-0002]: https://github.com/CodeYourFuture/cyf-tech-products/blob/main/docs/decisions/0002-migrate-from-cra-to-vite.md
 [cra eslint]: https://github.com/facebook/create-react-app/tree/main/packages/eslint-config-react-app
+[cra jest]: https://create-react-app.dev/docs/running-tests/#configuration
 [cra proxy]: https://create-react-app.dev/docs/proxying-api-requests-in-development/
 [create react app]: https://create-react-app.dev/
 [css pre-processors]: https://vitejs.dev/guide/features.html#css-pre-processors
