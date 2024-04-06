@@ -3,13 +3,13 @@ As explained in [ADR-0002], we are migrating our [Create React App] (CRA)-based 
 > ⚠️ If you have any problems migrating your app to Vite while following this guide, report them in [#cyf-tech-products][slack-tech-products].
 ### Prerequisites
 
-Per [the Vite docs][vite scaffolding]:
+[The Vite docs][vite scaffolding] say:
 
 > **Compatibility Note**
 > 
 > Vite requires [Node.js](https://nodejs.org/en/) version 18+. 20+. However, some templates require a higher Node.js version to work, please upgrade if your package manager warns about it.
 
-Given [ADR-0001] we should be moving all Tech Products repos to Node ^20.9, ensure this is done before starting the Vite migration.
+Given [ADR-0001] we should be moving all Tech Products repos to Node ^20.9; ensure this is done _before_ starting the Vite migration.
 
 ### Dependencies
 
