@@ -207,6 +207,8 @@ Update your linting script in `package.json` to explicitly [include][eslint ext]
 +     "lint": "eslint --ext js,jsx src",
 ```
 
+Once all of the linting has been set up (including the optional steps below, if relevant), run `npm run lint`/`yarn lint` and fix any issues so we don't break the pipeline (you can apply some fixes automatically with `npm run lint -- --fix`/`yarn lint --fix`, others may require a bit more work).
+
 #### Optional - additional CRA rules
 
 To restore the best of what CRA included, you can then also add:
