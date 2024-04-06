@@ -206,6 +206,9 @@ Update your linting script in `package.json` to explicitly [include][eslint ext]
 -     "lint": "eslint src",
 +     "lint": "eslint --ext js,jsx src",
 ```
+
+#### Optional - additional CRA rules
+
 To restore the best of what CRA included, you can then also add:
 
 ```bash
@@ -241,6 +244,8 @@ and add the following presets and rules:
       ],
     },
 ```
+
+#### Optional - additional CYF rules
 
 CYF also has [its own ESLint configuration][cyf eslint] you could adopt at this point, by installing:
 
