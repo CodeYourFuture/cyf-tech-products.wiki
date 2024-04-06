@@ -1,6 +1,15 @@
 As explained in [ADR-0002], we are migrating our [Create React App] (CRA)-based client applications over to [Vite] (and [Vitest] to replace CRA-managed [Jest]).
 
-> ⚠️ If you have any problems migrating your app to Vite while following this guide, report them in [#cyf-tech-products](https://codeyourfuture.slack.com/archives/C04LXPM69B6).
+> ⚠️ If you have any problems migrating your app to Vite while following this guide, report them in [#cyf-tech-products][slack-tech-products].
+### Prerequisites
+
+Per [the Vite docs][vite scaffolding]:
+
+> **Compatibility Note**
+> 
+> Vite requires [Node.js](https://nodejs.org/en/) version 18+. 20+. However, some templates require a higher Node.js version to work, please upgrade if your package manager warns about it.
+
+Given [ADR-0001] we should be moving all Tech Products repos to Node ^20.9, ensure this is done before starting the Vite migration.
 
 ### Dependencies
 
@@ -281,6 +290,7 @@ yarn remove http-proxy-middleware
 
 \* _this is achieved by literal text replacement, as `process.env` doesn't exist in the browser - see e.g. https://stackoverflow.com/a/76440819/3001761 for details_
 
+[adr-0001]: https://github.com/CodeYourFuture/cyf-tech-products/blob/main/docs/decisions/0001-supported-node-versions.md
 [adr-0002]: https://github.com/CodeYourFuture/cyf-tech-products/blob/main/docs/decisions/0002-migrate-from-cra-to-vite.md
 [cra eslint]: https://github.com/facebook/create-react-app/tree/main/packages/eslint-config-react-app
 [cra proxy]: https://create-react-app.dev/docs/proxying-api-requests-in-development/
@@ -294,6 +304,7 @@ yarn remove http-proxy-middleware
 [jsx]: https://react.dev/learn/writing-markup-with-jsx
 [node-sass]: https://www.npmjs.com/package/node-sass
 [sass]: https://www.npmjs.com/package/sass
+[slack-tech-products]: https://codeyourfuture.slack.com/archives/C04LXPM69B6
 [vi helper]: https://vitest.dev/api/vi.html
 [vite]: https://vitejs.dev/
 [vite cli]: https://vitejs.dev/guide/cli.html
@@ -301,6 +312,7 @@ yarn remove http-proxy-middleware
 [vite preview port]: https://vitejs.dev/config/preview-options.html#preview-port
 [vite proxy]: https://vitejs.dev/config/server-options.html#server-proxy
 [vite react template]: https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react
+[vite scaffolding]: https://vitejs.dev/guide/#scaffolding-your-first-vite-project
 [vite server port]: https://vitejs.dev/config/server-options.html#server-port
 [vite sourcemap]: https://vitejs.dev/config/build-options.html#build-sourcemap
 [vitest]: https://vitest.dev/
