@@ -140,7 +140,7 @@ for (let i = 0; i < 4; i++) {
 <details>
 <summary>Don't leave unused, commented-out code lying around. Just delete it - if we need it back, we can use the version history we have in git/GitHub to recover it.</summary>
 
-#### Don't
+**Don't**:
 
 ```javascript
 // console.log('student Id',params.studentId)
