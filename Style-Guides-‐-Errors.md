@@ -146,7 +146,7 @@ try {
 <details>
 <summary>Sometimes we can handle <em>some</em> errors, but want to re-throw in other cases. If this is done incorrectly, though, the context of the original problem is lost.</summary>
 
-The first argument to [the `Error` constructor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/Error) is the _message_, which should be a string. If you pass an error object, it is stringified (e.g. `new Error("oh no!")` -> `"Error: oh no!"`) and all of the context is lost. Instead, if more context is needed, give a proper message and use the _second_ argument to pass a `cause`.
+The first argument to [the `Error` constructor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/Error) is the _message_, which should be a string. If an error object is passed instead, it is stringified (e.g. `new Error("oh no!")` -> `"Error: oh no!"`) and all of the context is lost. Instead, if more context is needed, give a proper message and use the _second_ argument to pass a `cause`.
 
 **Don't**:
 
