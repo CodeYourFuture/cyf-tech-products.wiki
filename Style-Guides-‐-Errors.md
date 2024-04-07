@@ -47,7 +47,7 @@ throw new Error("something went wrong");
 
 ```javascript
 // define Error subclass
-export class MissingResource extends Error {
+class MissingResource extends Error {
   constructor(id) {
     super(`Resource not found: ${id}`);
   }
