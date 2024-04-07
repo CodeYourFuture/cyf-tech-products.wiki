@@ -90,7 +90,7 @@ class CodedError extends Error {
 // throw the subclass as needed
 throw new CodedError("RESOURCE_MISSING", `Resource not found: ${resourceId}`);
 
-// handle the subclass explicitly
+// handle the coded case explicitly
 try {
   // do some stuff
 } catch (err) {
