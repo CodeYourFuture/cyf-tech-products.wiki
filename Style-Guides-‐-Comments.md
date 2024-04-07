@@ -19,7 +19,7 @@ A crucial thing to remember is that comments are **not executed**, so there's ge
 ### Use JSDoc
 
 <details>
-<summary><a href="https://jsdoc.app/">JSDoc</a> is a structured format for multi-line comments that is recognised by many developer tools (including VS Code). You can provide a description, document parameters, describe the return value, and even add useful context like links to external resources.</summary>
+<summary><a href="https://jsdoc.app/">JSDoc</a> is a structured format for multi-line comments that is recognised by many developer tools (including VS Code). We can provide a description, document parameters, describe the return value, and even add useful context like links to external resources.</summary>
 
 For example, the following JSDoc on a function definition:
 
@@ -38,7 +38,7 @@ export function calculateDate(startDate, days) {
 }
 ```
 
-gets rendered when you mouse-over a call to that function as:
+gets rendered when we mouse-over a call to that function as:
 
 <img width="550" alt="Screenshot 2024-04-06 at 10 46 05" src="https://github.com/CodeYourFuture/cyf-tech-products/assets/785939/ed76918f-087f-47b1-a845-63ac374cb492">
 
@@ -106,7 +106,7 @@ router.put('/feedback-point', editFeedbackPoint)
 ### Repeat the code
 
 <details>
-<summary>A comment that simply says what the code does is generally <strong>not</strong> useful - assume the reader is familiar with the language you're using.</summary>
+<summary>A comment that simply says what the code does is generally <strong>not</strong> useful - assume the reader is familiar with the language being used.</summary>
 
 For example, from the [MDN style guide](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide/Code_style_guide/JavaScript#comments), contrast the comments that restate _what_ vs. the comment that adds _why_:
 
