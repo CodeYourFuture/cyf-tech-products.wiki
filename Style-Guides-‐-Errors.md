@@ -165,7 +165,7 @@ throw new Error("an additional message", { cause: err });  // add more context
 or:
 ```javascript
 throw new Error("a separate message");  // explicitly drop original context
-throw new error(err.message);  // drop original context but keep message
+throw new Error(err.message);  // drop original context but keep message
 ```
 </details>
 
