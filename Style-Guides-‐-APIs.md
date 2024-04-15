@@ -9,13 +9,13 @@ An API (Application Programming Interface) generally defines a way for two progr
 
 This generally maps to CRUD operations for managing resources within our system as follows:
 
-| Operation | Method | Path/Endpoint | Request body | Response body |
-|---|---|---|---|---|
-| Create | `POST` | `/{name}` | Resource (excluding ID, as it's not yet known) | Resource (now including ID!) |
-| Read many | `GET` | `/{name}` | _N/A_ | Array of resources |
-| Read one | `GET` | `/{name}/{id}` | _N/A_ | Resource |
-| Update | `PATCH`/`PUT` | `/{name}/{id}` | Updated resource (`PUT`) or description of update (`PATCH`) | Updated resource |
-| Delete | `DELETE` | `/{name}/{id}` | _N/A_ | _N/A_ |
+| Operation | Method | Path/Endpoint | Request body | Success status code | Response body |
+|---|---|---|---|---|---|
+| Create | `POST` | `/{name}` | Resource (excluding ID, as it's not yet known) | 201 Created | Resource (now including ID!) |
+| Read many | `GET` | `/{name}` | _N/A_ | 200 OK | Array of resources |
+| Read one | `GET` | `/{name}/{id}` | _N/A_ | 200 OK | Resource |
+| Update | `PATCH`/`PUT` | `/{name}/{id}` | Updated resource (`PUT`) or description of update (`PATCH`) | 200 OK | Updated resource |
+| Delete | `DELETE` | `/{name}/{id}` | _N/A_ | 204 No Content | _N/A_ |
 
 ## ✅ Do
 
