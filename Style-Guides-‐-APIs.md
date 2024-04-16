@@ -59,9 +59,37 @@ Common RESTful conventions include:
 
 </details>
 
+### Apply role-based access control
+
+<details>
+
+<summary>It might sound complicated, but RBAC really just means: be selective about the actions particular kinds of user can take.</summary>
+
+Generally our apps have at least three levels of permission:
+
+- Unauthenticated users can only use a small number of (usually read-only) public endpoints;
+- Regular authenticated users can see some additional non-public data and (generally) edit only their own details; and
+- Administrative users can see most data within the system and can even edit or delete other users' details.
+
+Always consider the [_principle of least privilege_](https://en.wikipedia.org/wiki/Principle_of_least_privilege) and, although we're fortunate that our users generally do not want to harm the organisation, imagine what they could do if they _did_.
+
+</details>
+
 ## 🤔 Consider
 
 ## ❌ Don't
+
+### Trust anything the user supplies
+
+<details>
+
+<summary>Although most of the requests to our APIs are formed by our own React-based client applications, it is entirely possible to make requests with Postman, <code>curl</code> or just <code>fetch</code> in the browser console. <strong>Never</strong> rely on client-side validation alone.</summary>
+
+Ensure any content in the request payload is validated (checking e.g. property names; value types; string lengths and formats) on the server, and do not just take the `req.body` and dump it into the database.
+
+One thing we _can_ trust is the authentication principal, conventionally exposed as the `req.user` in Express apps; JWTs and cookies are signed server-side and can therefore be validated to ensure the content has not been tampered with.
+
+</details>
 
 ## 📚 Resources
 
