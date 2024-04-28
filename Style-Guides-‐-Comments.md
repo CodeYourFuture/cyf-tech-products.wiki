@@ -99,6 +99,8 @@ router.put('/feedback-point', editFeedbackPoint)
 ```
 <img width="550" alt="Screenshot 2024-04-06 at 11 19 20" src="https://github.com/CodeYourFuture/cyf-tech-products/assets/785939/0c42f257-7d88-49de-a337-26cce9ddb7fb">
 
+As of [VS Code 1.88](https://code.visualstudio.com/updates/v1_88#_minimap-section-headers) region comments get used as headers in the minimap too. 
+
 </details>
 
 ## ❌ Don't
