@@ -144,8 +144,15 @@ for (let i = 0; i < 4; i++) {
 
 **Don't**:
 
-```javascript
-// console.log('student Id',params.studentId)
+```diff
+- console.log('student Id',params.studentId)
++ // console.log('student Id',params.studentId)
+```
+
+**Do**:
+
+```diff
+- console.log('student Id',params.studentId)
 ```
 
 </details>
