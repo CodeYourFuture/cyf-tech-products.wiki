@@ -93,6 +93,7 @@ One thing we _can_ trust is the authentication principal, conventionally exposed
 
 ## 📚 Resources
 
+- [Zalando RESTful API and Event Guidelines](https://opensource.zalando.com/restful-api-guidelines/)
 - 📖 [OpenAPI](https://www.openapis.org/)
 - 📖 [Choosing an HTTP Status Code — Stop Making It Hard](https://www.codetinkerer.com/2015/12/04/choosing-an-http-status-code.html)
 - 📖 [Representational State Transfer (REST)](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) - the original definition
