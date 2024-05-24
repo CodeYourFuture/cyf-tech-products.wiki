@@ -133,9 +133,6 @@ Add the following section to the `vite.config.js` configuration file:
   test: {
     environment: "jsdom",
     globals: true,
-    setupFiles: [
-      "./src/setupTests.js",
-    ],
   },
 ```
 
