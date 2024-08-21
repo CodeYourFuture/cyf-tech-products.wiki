@@ -13,6 +13,7 @@ When you approve a PR, you’re offering your personal guarantee that:
 - [Code Reviews: Hints, tips & principles](https://medium.com/accurx/code-reviews-hints-tips-principles-cc778a2b2611) by Benjamin Osborne @ Accurx
 - [Pull Request Best Practices: Our Tips](https://linearb.io/blog/pull-request-best-practices-our-tips#pull-requests-best-practices-for-the-reviewer) by Carlos Schults @ LinearB
 - [Top ten pull request review mistakes](https://blog.scottnonnenberg.com/top-ten-pull-request-review-mistakes/) by Scott Nonnenberg
+- [Code Review Antipatterns](https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/code-review-antipatterns/) by Simon Tatham
 
 ### Checklist 
 
