@@ -117,7 +117,7 @@ It's common in Express APIs to have a catch-all error handling in the controller
 export const handleRequest = (req, res) => {
   try {
     // ...
-  } catch (err) {
+  } catch {
     res.status(400).send({ success: false, error: "Something went wrong!" });
   }
 };
