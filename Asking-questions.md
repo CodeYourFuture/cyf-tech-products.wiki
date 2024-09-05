@@ -16,6 +16,7 @@ Page to describe the format of asking questions
 5) Ask for advice/confirmation
 
 ### Resources
+- [Reporting bugs](https://cyf-workshops.netlify.app/#reporting-bugs)
 - [Don't Ask to Ask](https://dontasktoask.com/)
 - [No Hello](https://www.nohello.com/)
 - [How to Ask - Stack Overflow](https://stackoverflow.com/help/how-to-ask)
