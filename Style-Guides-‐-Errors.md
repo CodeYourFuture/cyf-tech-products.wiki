@@ -103,6 +103,58 @@ try {
 
 </details>
 
+### Logging errors we can't handle
+
+<details>
+
+<summary>We don't want to leak details of internal issues to end-users of our APIs, but it's still useful for devs to be able to get more data when something goes wrong in production.</summary>
+
+It's common in Express APIs to have a catch-all error handling in the controller, to ensure we send a sensible response to the request in all cases. But we also need to make sure that we'll have enough information when things go wrong, by reviewing the actual logs from the application. That means logging the error before responding, so the details show up in e.g. Papertrail and/or the Kubernetes pod logs.
+
+**Don't**:
+
+```javascript
+export const handleRequest = (req, res) => {
+  try {
+    // ...
+  } catch (err) {
+    res.status(400).send({ success: false, error: "Something went wrong!" });
+  }
+};
+```
+
+
+**Do**:
+
+```javascript
+export const handleRequest = (req, res) => {
+  try {
+    // ...
+  } catch (err) {
+    console.error(err);  // or use a proper logger, if available
+    res.status(400).send({ success: false, error: "Something went wrong!" });
+  }
+};
+```
+
+or:
+
+```javascript
+export const handleRequest = (req, res, next) => {
+  try {
+    // ...
+  } catch (err) {
+    if (/* we can respond here */) {
+      // ...
+    } else {
+      next(err);  // let other middleware handle it
+    }
+  }
+};
+```
+
+</details>
+
 ## ❌ Don't
 
 ### Catch errors we can't handle
