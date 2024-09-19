@@ -4,8 +4,6 @@
 
 [Git] is a _distributed version control system_ (DVCS). You can interact with it via the `git` CLI, or various GUI tools including the GitHub web interface.
 
-Most of our repos have two (sometimes three) deployed branches, whose names correspond with the environment they're deployed to
-
 It's a very powerful tool, but if misused can create [very confusing results](https://x.com/HenryHoffman/status/694184106440200192).
 
 ## ✅ Do
