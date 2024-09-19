@@ -1,4 +1,12 @@
-[![](https://imgs.xkcd.com/comics/git.png)](https://xkcd.com/1597/)
+[![Git](https://imgs.xkcd.com/comics/git.png)](https://xkcd.com/1597/)
+
+## 📋 Description
+
+[Git] is a _distributed version control system_ (DVCS). You can interact with it via the `git` CLI, or various GUI tools including the GitHub web interface.
+
+Most of our repos have two (sometimes three) deployed branches, whose names correspond with the environment they're deployed to
+
+It's a very powerful tool, but if misused can create [very confusing results](https://x.com/HenryHoffman/status/694184106440200192).
 
 ## ✅ Do
 
@@ -89,5 +97,8 @@ So that these will be included as part of what you're reviewing, use the [`--int
 
 ## 📚 Resources
 
+- 📖 [Git documentation][git]
 - 📖 [Git articles](https://jvns.ca/#git) by Julia Evans
 - 📖 [Tell Git Your Intentions](https://nodunayo.medium.com/tell-git-your-intentions-1ed062294320) by Nadia Odunayo
+
+[git]: https://git-scm.com/
