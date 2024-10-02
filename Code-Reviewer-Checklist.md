@@ -89,7 +89,7 @@ You should be going through the following:
 
     * 💡 suggestion, no change needed before approval
 
-### :x: **Don't**
+### ❌ **Don't**
 
 * Leave trivial comments like 👍, LGTM (_"looks good to me"_) or nothing at all
 
