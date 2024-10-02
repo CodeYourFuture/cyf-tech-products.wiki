@@ -53,13 +53,13 @@ This will give you a few shortcuts to do frequent actions with fewer keystrokes 
 <details>
 <summary>It can be helpful to use a tool that can give you a more graphical interface to your branches and commits. But remember: the <code>git</code> CLI works everywhere, you might not always have access to other UIs.</summary>
 
-For example, you may already have [GitHub Desktop](https://desktop.github.com/) installed from the CYF course. Many IDEs (including [Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/intro-to-git) and e.g. JetBrains' [WebStorm](https://www.jetbrains.com/help/webstorm/using-git-integration.html)) have their own version control integration. There are also specific tools optimised around working with `git` in _and out_ of GitHub, like [Tower](https://www.git-tower.com/).
+For example, you may already have [GitHub Desktop](https://desktop.github.com/) installed from the CYF course. Many IDEs (including [Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/intro-to-git) and e.g. JetBrains' [WebStorm](https://www.jetbrains.com/help/webstorm/using-git-integration.html)) have their own version control integration. There are also specific tools optimised around working with `git` in _and out_ of GitHub, like [Tower](https://www.git-tower.com/) and [GitKraken](https://www.gitkraken.com/).
 
 </details>
 
 ## ❌ Don't
 
-### Make meaningless commit messages
+### Write meaningless commit messages
 
 <details>
 <summary>Think of commit messages like <a href="https://github.com/CodeYourFuture/cyf-tech-products/wiki/Style-Guides-%E2%80%90-Comments">comments</a> - they should add context telling the reader <em>why</em> those changes were made.</summary>
