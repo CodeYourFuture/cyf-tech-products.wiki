@@ -46,7 +46,7 @@ Note that Vite goes in `devDependencies`, unlike `react-scripts` which encourage
 
     ```javascript
     import react from '@vitejs/plugin-react-swc'
-    import { defineConfig } from 'vitest/config'
+    import { defineConfig } from 'vite'
     
     export default defineConfig({
       build: {
@@ -128,7 +128,10 @@ yarn add --dev vitest jsdom
 ```
 
 Add the following section to the `vite.config.js` configuration file:
-
+```diff
+- import { defineConfig } from 'vite'
++ import { defineConfig } from 'vitest/config'
+```
 ```javascript
   test: {
     environment: "jsdom",
