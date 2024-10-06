@@ -308,6 +308,7 @@ yarn remove http-proxy-middleware
 - [#33 Migrate client tooling to Vite/Vitest](https://github.com/CodeYourFuture/tech-products-demo/pull/33) in `CodeYourFuture/tech-products-demo`
 - [JS TTD Vite](https://blog.jonrshar.pe/2023/Dec/17/js-tdd-vite.html) shows how to set up a simple Vite React app for testing
 - [`ac5356e` "Migrate from CRA to Vite"](https://github.com/textbook/abv/commit/ac5356e5825268cd6d13b1254b98a7f31103afc2) in `textbook/abv` (**note**: also includes TypeScript)
+- [`c036603` "Migrate client build and dev server to Vite"](https://github.com/textbook/impasse/commit/c0366031fb7a43f1b466be24150ae900235c3867) (in a full-stack app, from Babel and Webpack)
 
 
 \* _this is achieved by literal text replacement, as `process.env` doesn't exist in the browser - see e.g. https://stackoverflow.com/a/76440819/3001761 for details_
