@@ -35,6 +35,11 @@ You should be going through the following:
 
     - What approach would you take to meet this goal?
 
+    - _(If there are previous rounds of feedback or other comments)_
+
+        - Do you agree or disagree with the previous feedback?
+        - Has that feedback been adequately dealt with by the author?
+
 -  **Build** - review the results of the CI pipeline (_Checks_ tab) and consider the following question:
 
     - Does the build still pass?
@@ -70,6 +75,8 @@ You should be going through the following:
 ## 🏁 Creating a review
 
 ### ✅ **Do**
+
+* Provide comments on the code and PR so your work is visible
 
 * Prefer **Approve** or **Request changes**, to be clear about whether you think the code is ready to merge or not, over **Comment** (or leaving a regular comment in the _Conversation_ tab)
 
