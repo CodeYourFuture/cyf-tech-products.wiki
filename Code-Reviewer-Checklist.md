@@ -117,3 +117,5 @@ You should be going through the following:
 - [Top ten pull request review mistakes](https://blog.scottnonnenberg.com/top-ten-pull-request-review-mistakes/) by Scott Nonnenberg
 
 - [Code Review Antipatterns](https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/code-review-antipatterns/) by Simon Tatham
+
+- [Reverse Code Review: My Approach To Code Reviews](https://dailyrefactor.com/reverse-code-review-my-approach-to-code-reviews) by Aleksander Kaim
