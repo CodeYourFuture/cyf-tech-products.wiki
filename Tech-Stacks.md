@@ -23,8 +23,10 @@
 | | GitHub OAuth | ✅ | ✅ |
 | | GitHub API | | | | | | ✅ | ✅ |
 | | Slack | | | | | | | ✅ |
-| | AWS SES | ✅ | ✅ |
+| | AWS SES | ✅ | ✅ | | | | | | ✅ |
 | | AWS S3 | | ✅ | | | | | | ✅ |
+| | Google Sheets | | | | | | ✅ <sup>7</sup> |
+| | Pulse (scheduler) | ✅ | ✅ |
 | **Testing** | | Class Planner | CYF API | Dashboard | Volunteer Form | Intro to Digital | Good PR | GitBot | Student Emails | _Rainbird_ |
 | | Vitest | ✅ | | | | | ✅ | ✅ |
 | | Jest | | ✅ | ✅ | ✅ | ✅ | | | ✅ |
@@ -50,3 +52,4 @@
 4. Not currently active
 5. We intend to migrate these to GitHub Actions
 6. Netlify Functions, similar to AWS Lambda
+7. Temporary feature for sideloading data
