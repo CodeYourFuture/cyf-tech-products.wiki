@@ -53,5 +53,5 @@
 5. We intend to migrate these to GitHub Actions
 6. Netlify Functions, similar to AWS Lambda
 7. Temporary feature for sideloading data
-8. But they haven't changed in 8 years, don't run in CI and seem to be totally ignored
+8. But they haven't changed in 6 years, don't run in CI and seem to be totally ignored
 9. Combined Vitest and Cypress
