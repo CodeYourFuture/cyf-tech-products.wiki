@@ -27,10 +27,10 @@
 | | AWS S3 | | ✅ | | | | | | ✅ |
 | | Google Sheets | | | | | | ✅ <sup>7</sup> |
 | | Pulse (scheduler) | ✅ | ✅ |
-| **Testing** | | Class Planner | CYF API | Dashboard | Volunteer Form | Intro to Digital | Good PR | GitBot | Student Emails | _Rainbird_ |
-| | Vitest | ✅ | | | | | ✅ | ✅ |
-| | Jest | | ✅ | ✅ | ✅ | ✅ | | | ✅ |
-| | Cypress | ✅ | | | ✅ | ✅ |
+| **Testing**<br>_% coverage_ | | Class Planner | CYF API | Dashboard | Volunteer Form | Intro to Digital | Good PR | GitBot | Student Emails | _Rainbird_ |
+| | Vitest | ✅<br>_~80%_<sup>9</sup> | | | | | ✅ | ✅<br>_~93%_ |
+| | Jest | | ✅ | ✅<br>_~25%_ | ✅<br>_~17%_ | ✅<br>_~33%_ | | | ✅ |
+| | Cypress | ✅<br>_~80%_<sup>9</sup> | | | ✅ | ✅ <sup>8</sup> |
 | | Playwright | ✅ <sup>3</sup> |
 | | LocalStack | ✅ | ✅ |
 | | Testcontainers | ✅ |
@@ -53,3 +53,5 @@
 5. We intend to migrate these to GitHub Actions
 6. Netlify Functions, similar to AWS Lambda
 7. Temporary feature for sideloading data
+8. But they haven't changed in 8 years, don't run in CI and seem to be totally ignored
+9. Combined Vitest and Cypress
