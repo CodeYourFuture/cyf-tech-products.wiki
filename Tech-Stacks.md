@@ -1,49 +1,49 @@
-| Category | Technology | [Class Planner](https://github.com/CodeYourFuture/classPlanner) | [CYF API](https://github.com/CodeYourFuture/cyf-api) | [Dashboard](https://github.com/CodeYourFuture/dashboard) | [Volunteer Form](https://github.com/CodeYourFuture/cyf-forms) | [Intro to Digital](https://github.com/CodeYourFuture/application-process) | [Good PR](https://github.com/CodeYourFuture/good-pr) | [GitBot](https://github.com/CodeYourFuture/gitbot) | [Student Emails](https://github.com/CodeYourFuture/students-emails) | [_Rainbird_](https://github.com/CodeYourFuture/project-rainbird)<sup>4</sup> |
-|---|---|---|---|---|---|---|---|---|---|---|
+| Category | Technology | [Monoco](https://github.com/CodeYourFuture/monoco) | [Class Planner](https://github.com/CodeYourFuture/classPlanner) | [CYF API](https://github.com/CodeYourFuture/cyf-api) | [Dashboard](https://github.com/CodeYourFuture/dashboard) | [Volunteer Form](https://github.com/CodeYourFuture/cyf-forms) | [Intro to Digital](https://github.com/CodeYourFuture/application-process) | [Good PR](https://github.com/CodeYourFuture/good-pr) | [GitBot](https://github.com/CodeYourFuture/gitbot) | [Student Emails](https://github.com/CodeYourFuture/students-emails) | [_Rainbird_](https://github.com/CodeYourFuture/project-rainbird)<sup>4</sup> |
+|---|---|---|---|---|---|---|---|---|---|---|---|
 | **Language** |
-| | JavaScript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | | ✅ | ✅ |
-| | TypeScript | ✅ <sup>1</sup> | | | | | | ✅ | ✅ |
+| | JavaScript | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | | ✅ | ✅ |
+| | TypeScript | ✅ | ✅ <sup>1</sup> | | | | | | ✅ | ✅ |
 | **Library**/**Framework** |
-| | Express | ✅ | ✅ | | | | | | | ✅ |
-| | React | ✅ | | ✅ | ✅ | ✅ | ✅ | | | ✅ |
-| | Create React App | | | ✅ <sup>2</sup> | | ✅ <sup>2</sup> |
-| | React Router | ✅ | | ✅ | ✅ | ✅ | | | | ✅ |
-| | Redux | | | ✅ | ✅ | ✅ |
-| | Next.js | | | | | | ✅ | | | | 
-| | Vite | ✅ | | | ✅ |
-| | Babel | | ✅ | | | | | | | ✅ |
-| | Webpack | | | | | | | | | ✅ |
-| **Database** | | Class Planner | CYF API | Dashboard | Volunteer Form | Intro to Digital | Good PR | GitBot | Student Emails | _Rainbird_ |
-| | Postgres (AWS RDS) | | | | | | ✅ | | | ✅ |
-| | MongoDB (Atlas) | ✅ | ✅  
-| | DynamoDB | | | | | | | | ✅ |
+| | Express | | ✅ | ✅ | | | | | | | ✅ |
+| | React | ✅ | ✅ | | ✅ | ✅ | ✅ | ✅ | | | ✅ |
+| | Create React App | | | | ✅ <sup>2</sup> | | ✅ <sup>2</sup> |
+| | React Router | ✅ | ✅ | | ✅ | ✅ | ✅ | | | | ✅ |
+| | Redux | | | | ✅ | ✅ | ✅ |
+| | Next.js | | | | | | | ✅ | | | | 
+| | Vite | ✅ | ✅ | | | ✅ |
+| | Babel | | | ✅ | | | | | | | ✅ |
+| | Webpack | | | | | | | | | | ✅ |
+| **Database** | | **Monoco** | **Class Planner** | **CYF API** | **Dashboard** | **Volunteer Form** | **Intro to Digital** | **Good PR** | **GitBot** | **Student Emails** | _**Rainbird**_ |
+| | Postgres (AWS RDS) | ✅ | | | | | | ✅ | | | ✅ |
+| | MongoDB (Atlas) | | ✅ | ✅  
+| | DynamoDB | | | | | | | | | ✅ |
 | **ORM** |
-| | Mongoose | ✅ | ✅ |
-| | Prisma | | | | | | ✅ 
-| | Knex | | | | | | | | | ✅ |
+| | Mongoose | | ✅ | ✅ |
+| | Prisma | | | | | | | ✅ 
+| | Knex | | | | | | | | | | ✅ |
 | **Integrations** |
-| | GitHub OAuth | ✅ | ✅ |
-| | GitHub API | | | | | | ✅ | ✅ |
-| | Slack | | | | | | | ✅ |
-| | AWS SES | ✅ | ✅ | | | | | | ✅ |
-| | AWS S3 | | ✅ | | | | | | ✅ |
-| | Google Sheets | | | | | | ✅ <sup>7</sup> |
-| | Pulse (scheduler) | ✅ | ✅ |
-| **Testing**<br>_% coverage_ | | Class Planner | CYF API | Dashboard | Volunteer Form | Intro to Digital | Good PR | GitBot | Student Emails | _Rainbird_ |
-| | Vitest | ✅<br>_~80%_<sup>9</sup> | | | | | ✅ <sup>10</sup> | ✅<br>_~93%_ |
-| | Jest | | ✅<br>_~47%_ | ✅<br>_~25%_ | ✅<br>_~17%_ | ✅<br>_~33%_ | | | ✅ |
-| | Cypress | ✅<br>_~80%_<sup>9</sup> | | | ✅ | ✅ <sup>8</sup> |
-| | Playwright | ✅ <sup>3</sup> |
-| | LocalStack | ✅ | ✅ |
-| | Testcontainers | ✅ |
+| | GitHub OAuth | ✅  | ✅ | ✅ |
+| | GitHub API | | | | | | | ✅ | ✅ |
+| | Slack | | | | | | | | ✅ |
+| | AWS SES | | ✅ | ✅ | | | | | | ✅ |
+| | AWS S3 | | | ✅ | | | | | | ✅ |
+| | Google Sheets | | | | | | | ✅ <sup>7</sup> |
+| | Pulse (scheduler) | | ✅ | ✅ |
+| **Testing**<br>_% coverage_ | | **Monoco** | **Class Planner** | **CYF API** | **Dashboard** | **Volunteer Form** | **Intro to Digital** | **Good PR** | **GitBot** | **Student Emails** | _**Rainbird**_ |
+| | Vitest | ✅ | ✅<br>_~80%_<sup>9</sup> | | | | | ✅ <sup>10</sup> | ✅<br>_~93%_ |
+| | Jest | | | ✅<br>_~47%_ | ✅<br>_~25%_ | ✅<br>_~17%_ | ✅<br>_~33%_ | | | ✅ |
+| | Cypress | | ✅<br>_~80%_<sup>9</sup> | | | ✅ | ✅ <sup>8</sup> |
+| | Playwright | ✅ | ✅ <sup>3</sup> |
+| | LocalStack | | ✅ | ✅ |
+| | Testcontainers | | ✅ |
 | **CI/CD** |
-| | GitHub Actions | ✅ | | ✅ | | | ✅ | ✅ | | ✅ |
-| | CircleCI<sup>5</sup> | | ✅ | | ✅ | ✅ 
+| | GitHub Actions | ✅ | ✅ | | ✅ | | | ✅ | ✅ | | ✅ |
+| | CircleCI<sup>5</sup> | | | ✅ | | ✅ | ✅ 
 | **Deployment**/**Hosting** |
-| | K8s on EC2 | ✅ | ✅ | | | | ✅ | | | ✅ |
-| | Netlify | | | | | | | ✅ <sup>6</sup> | |
-| | AWS Lambda | | | | | | | | ✅ |
-| | AWS S3 & CloudFront | | | ✅ | ✅ | ✅ | | | | |
+| | K8s on EC2 | | ✅ | ✅ | | | | ✅ | | | ✅ |
+| | Netlify | | | | | | | | ✅ <sup>6</sup> | |
+| | AWS Lambda | | | | | | | | | ✅ |
+| | AWS S3 & CloudFront | ✅ | | | ✅ | ✅ | ✅ | | | | |
 
 
 ### Notes
