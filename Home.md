@@ -7,6 +7,8 @@ Help us keeping this up-to-date!
 ### Contents
 
 - [**Tech Stacks**](https://github.com/CodeYourFuture/cyf-tech-products/wiki/Tech-Stacks) - an overview of the tools and technologies in use in our ecosystem
+- **Resources**
+    - 🔗 [CYF Brand Identity Guidelines](https://docs.google.com/presentation/d/1atvGEOaDfQVzjb7grKB7K4yt15dTn38ckCopDF4o2B8/edit?usp=sharing)
 - **How To**...
     - ...[ask a question](https://github.com/CodeYourFuture/cyf-tech-products/wiki/Asking-questions)
     - ...[review a PR
