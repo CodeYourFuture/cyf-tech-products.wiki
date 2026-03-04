@@ -37,8 +37,8 @@
 | | LocalStack | | ✅ | ✅ |
 | | Testcontainers | | ✅ |
 | **CI/CD** |
-| | GitHub Actions | ✅ | ✅ | | ✅ | | | ✅ | ✅ | | ✅ |
-| | CircleCI<sup>5</sup> | | | ✅ | | ✅ | ✅ 
+| | GitHub Actions | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | | ✅ |
+| | CircleCI<sup>5</sup> | 
 | **Deployment**/**Hosting** |
 | | K8s on EC2 | | ✅ | ✅ | | | | ✅ | | | ✅ |
 | | Netlify | | | | | | | | ✅ <sup>6</sup> | |
@@ -52,7 +52,7 @@
 2. We [intend to](https://github.com/CodeYourFuture/cyf-tech-products/blob/adr/0002-migrate-from-cra-to-vite/docs/decisions/0002-migrate-from-cra-to-vite.md) migrate these to Vite
 3. Only for a few container smoke tests
 4. Not currently active
-5. We intend to migrate these to GitHub Actions
+5. ~We intend to migrate these to GitHub Actions~ - Done!
 6. Netlify Functions, similar to AWS Lambda
 7. Temporary feature for sideloading data
 8. But they haven't changed in 6 years, don't run in CI and seem to be totally ignored
