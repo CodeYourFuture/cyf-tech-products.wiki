@@ -10,7 +10,7 @@
 | | React Router | ✅ | ✅ | | ✅ | ✅ | ✅ | | | | ✅ |
 | | Redux | | | | ✅ | ✅ | ✅ |
 | | Next.js | | | | | | | ✅ | | | | 
-| | Vite | ✅ | ✅ | | | ✅ |
+| | Vite | ✅ | ✅ | | | ✅ | ✅ |
 | | Babel | | | ✅ | | | | | | | ✅ |
 | | Webpack | | | | | | | | | | ✅ |
 | **Database** | | **Monoco** | **Class Planner** | **CYF API** | **Dashboard** | **Volunteer Form** | **Intro to Digital** | **Good PR** | **GitBot** | **Student Emails** | _**Rainbird**_ |
