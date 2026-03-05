@@ -6,7 +6,7 @@
 | **Library**/**Framework** |
 | | Express | | ✅ | ✅ | | | | | | | ✅ |
 | | React | ✅ | ✅ | | ✅ | ✅ | ✅ | ✅ | | | ✅ |
-| | Create React App | | | | ✅ <sup>2</sup> | | ✅ <sup>2</sup> |
+| | Create React App | | | | ✅ <sup>2</sup> | | |
 | | React Router | ✅ | ✅ | | ✅ | ✅ | ✅ | | | | ✅ |
 | | Redux | | | | ✅ | ✅ | ✅ |
 | | Next.js | | | | | | | ✅ | | | | 
