@@ -31,7 +31,7 @@
 | | Pulse (scheduler) | | ✅ | ✅ |
 | **Testing**<br>_% coverage_ | | **Monoco** | **Class Planner** | **CYF API** | **Dashboard** | **Volunteer Form** | **Intro to Digital** | **Good PR** | **GitBot** | **Student Emails** | _**Rainbird**_ |
 | | Vitest | ✅ | ✅<br>_~80%_<sup>9</sup> | | | | ✅<br>_~50%_ | ✅ <sup>10</sup> | ✅<br>_~93%_ |
-| | Jest | | | ✅<br>_~47%_ | ✅<br>_~25%_ | ✅<br>_~17%_ | ✅<br>_~33%_ | | | ✅ |
+| | Jest | | | ✅<br>_~47%_ | ✅<br>_~25%_ | ✅<br>_~17%_ | | | | ✅ |
 | | Cypress | | ✅<br>_~80%_<sup>9</sup> | | | ✅ | ✅ <sup>8</sup> |
 | | Playwright | ✅ | ✅ <sup>3</sup> |
 | | LocalStack | | ✅ | ✅ |
